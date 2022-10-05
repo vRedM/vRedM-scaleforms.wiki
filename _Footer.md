@@ -54,3 +54,8 @@
     percFromRad(input)
     getDialAngle(minRot, maxRot, scale, isClockwise)
     REMOVE()
+
+## [MOUSE_POINTER]
+    MOUSE_POINTER()
+    INITIALISE(mc)
+    SET_SCREEN_ASPECT(fPhysicalDifference, fLogicalDifference)
