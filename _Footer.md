@@ -63,4 +63,24 @@
 ## [MINIMAP_V2]
    MINIMAP_V2(mc)
    scaleUp(mc, shaderID)
+
+## [CONTROLLER_TEST]
+
+    CONTROLLER_TEST()
+    INITIALISE(mc)
+    resetIcon(mc)
+    growIcon(mc)
+    resetDpad(mc)
+    playDpad(mc)
+    SET_INPUT_EVENT(direction)
+    SET_ANALOG_STICK_INPUT(isLeftStick, mouseX, mouseY)
+    SET_MOUSE_INPUT(mouseX, mouseY)
+    SET_RELATIVE_INPUT(scaledRelMouseX, scaledRelMouseY)
+    SET_MOUSE_BUTTON_STATES(pressedButtons)
+    SET_MOUSE_WHEEL(mouseWheel)
+    SET_MOUSEBOX_VISIBLE(value)
+    SET_ANALOG_TRIGGER_INPUT_VISIBLE(value)
+    SET_ANALOG_TRIGGER_INPUT(isLeftTrigger, normalizedInputValue)
+    drawMouseWheel()
+    clamp(value, min, max)
    
