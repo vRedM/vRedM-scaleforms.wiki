@@ -59,3 +59,8 @@
     MOUSE_POINTER()
     INITIALISE(mc)
     SET_SCREEN_ASPECT(fPhysicalDifference, fLogicalDifference)
+
+## [MINIMAP_V2]
+   MINIMAP_V2(mc)
+   scaleUp(mc, shaderID)
+   
